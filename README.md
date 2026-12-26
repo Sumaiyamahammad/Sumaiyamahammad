@@ -55,7 +55,7 @@
 | **AeroBus** | Responsive bus ticket booking web app featuring interactive seat selection, passenger validation, fare/GST calculation, and UPI QR generation. | HTML5, CSS3, JavaScript, localStorage | [Repo](https://github.com/Sumaiyamahammad/Aerobus) |
 | **Developer Portfolio** | Interactive personal portfolio site presenting projects, technical skills, education, and software development journey. | HTML5, CSS3, JavaScript, GitHub Pages | [Live Site](https://sumaiyamahammad.github.io/) · [Repo](https://github.com/Sumaiyamahammad/Sumaiyamahammad.github.io) |
 | **Learning Landing Page** | Clean, responsive educational web landing page built with modern HTML and CSS layout techniques. | HTML5, CSS3 | [Repo](https://github.com/Sumaiyamahammad/landing-page) |
-| **Food Munch Website** | Responsive restaurant web interface featuring menu exploration, delivery details, and payment sections. | HTML5, CSS3, JavaScript | [Repo](https://github.com/Sumaiyamahammad/vs) |
+| **Food Munch Website** | Responsive restaurant web interface featuring menu exploration, delivery details, and payment sections. | HTML5, CSS3, JavaScript | [Repo](https://github.com/Sumaiyamahammad/food-munch) |
 
 ---
 
